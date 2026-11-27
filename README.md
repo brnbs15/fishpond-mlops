@@ -338,7 +338,8 @@ A projektet **Claude Code** (Anthropic, Claude Opus 5.5) segítségével készí
 * dokumentáció (ez a README) és a képernyőképek elkészítése.
 
 Hogyan: az MI kis lépésekben dolgozott, minden lépés után futtatva a teszteket, a flake8-at és a pyright-ot;
-az eredményeket és a commitokat átnéztem. A commitokban a `Co-Authored-By` sor jelzi az MI közreműködését.
+az eredményeket és a commitokat átnéztem, és a saját nevemen commitoltam. Az MI által írt részeket a commitok
+nem jelölik külön; hogy mire használtam, azt a fenti lista mutatja.
 
 ## Adatforrás és licenc
 
